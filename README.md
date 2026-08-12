@@ -1,16 +1,31 @@
-# React + Vite
+# PistonCrank Landing Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive landing page built with React and Tailwind CSS for a technical trade training program covering automotive diagnostics, maintenance, painting, and HVAC repair.
 
-Currently, two official plugins are available:
+## Tech Stack
+* **Frontend:** React.js
+* **Styling:** Tailwind CSS
+* **Form Routing:** WhatsApp API integration (`wa.me`)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Key Features
+* **Interactive Application Form:** Direct input validation and formatted WhatsApp profile routing.
+* **FAQ Accordion:** Responsive toggle section for key program information.
+* **Mobile-First Layout:** Compact design optimized for mobile devices.
 
-## React Compiler
+## Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/ElitepropsDev/PistonCrank.git](https://github.com/ElitepropsDev/PistonCrank.git)
+   cd PistonCrank
 
-## Expanding the ESLint configuration
+2. Install dependencies:
+    Bash
+    npm install
+3. Run development server:
+    Bash
+    npm run dev
+4. Build for production:
+Bash
+npm run build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
