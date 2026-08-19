@@ -37,7 +37,7 @@ export default function ActionSection() {
       `🛠️ *Trade Interest:* ${formData.tradeInterest}`;
 
     const encodedMessage = encodeURIComponent(message);
-    window.open(`https://wa.me/2349166354181?text=${encodedMessage}`, '_blank');
+    window.open(`https://wa.me/4917662828919?text=${encodedMessage}`, '_blank');
   };
 
   return (
